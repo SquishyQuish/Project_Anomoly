@@ -1,0 +1,53 @@
+{
+  "campaign_name": "Aethelgard Standard Campaign (v2 Template)",
+  "stages": [
+    {
+      "name": "Phase 1: Signal Acquisition (Physical Scouts)",
+      "mode": "parallel",
+      "tasks": [
+        { "script": "strategies/KpIndexScout.py" },
+        { "script": "strategies/ResonanceScout.py" },
+        { "script": "strategies/GeomagneticStormScout.py" },
+        { "script": "strategies/meteorite_impact_search.py" },
+        { "script": "strategies/FRB_Catalog_Search.py" },
+        { "script": "strategies/Earthquake_Light_Search.py" }
+      ]
+    },
+    {
+      "name": "Synthesis 1: Aggregate All Physical & Event Data",
+      "mode": "sequential",
+      "tasks": [
+        { "script": "aggregator.py" }
+      ]
+    },
+    {
+      "name": "Phase 2: Resonance Analysis (Humanistic & Correlational Scouts)",
+      "mode": "parallel",
+      "tasks": [
+        { "script": "strategies/HumanAnomalyScout.py" },
+        { "script": "strategies/BroadSpectrumSearch.py" },
+        { "script": "strategies/TechAnomalyScout.py" },
+        { "script": "strategies/AnimalAnomalyScout.py" },
+        { "script": "strategies/CoherenceDetector.py" },
+        { "script": "strategies/MemeticImpactAnalyzer.py" }
+      ]
+    },
+    {
+        "name": "Synthesis 2: Final Aggregation & Vector Analysis",
+        "mode": "sequential",
+        "tasks": [
+            { "script": "aggregator.py" },
+            { "script": "CorrelationAnalyzer.py" },
+            { "script": "vector_analysis.py" },
+            { "script": "intersection_analyzer.py" }
+        ]
+    },
+    {
+        "name": "Campaign Synthesis (Reflexive Pass Trigger)",
+        "mode": "sequential",
+        "tasks": [
+            { "script": "CampaignSynthesizer.py" }
+        ]
+    }
+  ]
+}

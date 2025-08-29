@@ -1,0 +1,12 @@
+{
+  "campaign_name": "Predictive Vigilance - Kp Forecast",
+  "stages": [
+    {
+      "name": "Stage 1: Geomagnetic Forecast Acquisition",
+      "mode": "sequential",
+      "tasks": [
+        {"script": "KpForecaster.py"}
+      ]
+    }
+  ]
+}

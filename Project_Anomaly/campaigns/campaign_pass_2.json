@@ -1,0 +1,20 @@
+{
+    "campaign_name": "Reflexive Campaign - Pass 2 (Targeted)",
+    "stages": [
+        {
+            "name": "Targeted Deep-Dive Analysis",
+            "mode": "sequential",
+            "tasks": [
+                {
+                    "script": "strategies/TargetedSearch.py",
+                    "args": [
+                        "--prompt-file",
+                        "campaigns\\generated_prompts\\generated_prompt_20250723112659.md",
+                        "--output-file",
+                        "reports\\targeted_report_20250723.json"
+                    ]
+                }
+            ]
+        }
+    ]
+}

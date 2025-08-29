@@ -1,0 +1,19 @@
+{
+  "campaign_name": "Geomagnetic Correlation Analysis",
+  "stages": [
+    {
+      "name": "Stage 1: Geomagnetic Data Acquisition",
+      "mode": "sequential",
+      "tasks": [
+        {"script": "strategies/KpIndexScout.py"}
+      ]
+    },
+    {
+      "name": "Stage 2: Statistical Correlation Analysis",
+      "mode": "sequential",
+      "tasks": [
+        {"script": "CorrelationAnalyzer.py"}
+      ]
+    }
+  ]
+}

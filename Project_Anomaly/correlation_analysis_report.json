@@ -1,0 +1,36 @@
+{
+    "report_timestamp_utc": "2025-07-23T15:14:28.746921+00:00",
+    "strategy_used": "CorrelationAnalyzer_v1",
+    "analysis_summary": {
+        "total_anomalies_analyzed": 58,
+        "anomalies_with_kp_data": 44,
+        "chi_squared_statistic": 499.7401683944559,
+        "p_value": 6.535192156942543e-102,
+        "significance_conclusion": "The correlation is HIGHLY statistically significant (p < 0.01).",
+        "observed_anomaly_distribution": {
+            "0": 1,
+            "1": 8,
+            "2": 15,
+            "3": 5,
+            "4": 6,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 3,
+            "9": 3
+        },
+        "expected_background_distribution_percent": {
+            "0": 0.029689116018738214,
+            "1": 0.14716797469124537,
+            "2": 0.2502281438218653,
+            "3": 0.26233497596885075,
+            "4": 0.17338930461763097,
+            "5": 0.08590375372634909,
+            "6": 0.03400863904605463,
+            "7": 0.011924317089493217,
+            "8": 0.004806229847295735,
+            "9": 0.0005475451724767294
+        },
+        "hypothesis_evaluation": "Based on a p-value of 0.000000, Dr. Chen's hypothesis that anomalous events cluster around periods of high geomagnetic disturbance is supported by this analysis."
+    }
+}

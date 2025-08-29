@@ -1,0 +1,31 @@
+# pyproject.toml
+
+[tool.ruff]
+# Target the latest stable Python version used in the project.
+target-version = "py312"
+
+# Define source directories.
+src = ["chimera", "tests"]
+
+[tool.ruff.lint]
+# A good starting set of rules. We can expand this over time.
+# "E", "F": Standard flake8
+# "I": isort (import sorting)
+# "UP": pyupgrade (modernize code)
+# "B": flake8-bugbear (common bugs)
+# "C4": flake8-comprehensions (unnecessary comprehensions)
+# "SIM": flake8-simplify (refactoring suggestions)
+# "PTH": Use `pathlib` instead of `os.path`
+select = ["E", "F", "I", "UP", "B", "C4", "SIM", "PTH"]
+
+[tool.ruff.format]
+# Enforce black-compatible formatting.
+quote-style = "double"
+
+[tool.bandit]
+# Tells bandit to only scan the `chimera` source directory.
+targets = ["chimera"]
+# Exclude certain checks if they are known to be false positives for this project.
+# For example, B101 is `assert_used`, which is fine in test code.
+# The main config should be strict. Override in specific files if needed.
+skips = []
